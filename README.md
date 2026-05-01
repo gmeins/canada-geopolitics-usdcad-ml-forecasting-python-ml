@@ -4,7 +4,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project investigates whether **geopolitical shocks and macroeconomic variables** can be used to forecast short-term movements in the **Canadian Dollar (USD/CAD)**. Canada's economy is deeply tied to commodity exports — particularly oil — making the CAD highly sensitive to global market dynamics.
 
@@ -16,7 +16,7 @@ Models are evaluated on a chronologically split test set to prevent data leakage
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ├── Final_assigment_Groupv2_5_days.ipynb   # Main notebook (end-to-end pipeline)
@@ -27,7 +27,7 @@ Models are evaluated on a chronologically split test set to prevent data leakage
 
 ---
 
-## 📊 Dataset Description
+## Dataset Description
 
 ### Raw Dataset — `canada_geopolitics_ML_FINAL.csv`
 - **Rows**: 4,347 | **Columns**: 22
@@ -60,7 +60,7 @@ Models are evaluated on a chronologically split test set to prevent data leakage
 
 ---
 
-## 🚩 Geopolitical Event Periods
+##  Geopolitical Event Periods
 
 The binary `Geo_Event` flag marks three major geopolitical shock windows:
 
@@ -85,7 +85,7 @@ Features engineered from raw market data:
 
 ---
 
-## 🧪 Methodology
+##  Methodology
 
 ### 1. Stationarity Testing (ADF)
 Augmented Dickey-Fuller tests are applied to return series and the USD/CAD level to verify stationarity assumptions before modelling.
@@ -102,7 +102,7 @@ A **chronological 80/20 split** is used (no shuffling) to simulate real forecast
 
 ---
 
-## 🤖 Models
+##  Models
 
 | # | Model | Task | Notes |
 |---|---|---|---|
@@ -114,7 +114,7 @@ A **chronological 80/20 split** is used (no shuffling) to simulate real forecast
 
 ---
 
-## 📏 Evaluation Metrics
+##  Evaluation Metrics
 
 - **Regression**: RMSE, MAE, R²
 - **Classification**: Accuracy, Directional Accuracy, AUC-ROC
@@ -122,13 +122,13 @@ A **chronological 80/20 split** is used (no shuffling) to simulate real forecast
 
 ---
 
-## 🔍 Model Explainability
+##  Model Explainability
 
 SHAP (SHapley Additive exPlanations) values are computed using `shap.TreeExplainer` on the best Random Forest model to identify the most influential features for each individual prediction. A SHAP summary plot is generated for the test set.
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Library | Purpose |
 |---|---|
@@ -143,7 +143,7 @@ SHAP (SHapley Additive exPlanations) values are computed using `shap.TreeExplain
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. **Clone the repository**
    ```bash
@@ -164,7 +164,7 @@ SHAP (SHapley Additive exPlanations) values are computed using `shap.TreeExplain
 
 ---
 
-## 📌 Key Findings
+##  Key Findings
 
 - **Oil Return** and **VIX Change** are consistently the top predictors of short-term CAD movements across all models.
 - **Geopolitical event periods** show significantly elevated volatility in both oil prices and the USD/CAD rate.
